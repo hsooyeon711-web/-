@@ -2,11 +2,11 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router';
 import svgPaths from '../../imports/svg-22zxg59o2x';
 import originalSvgPaths from '../../imports/svg-b8t03szcqy';
-import imgBackground from 'figma:asset/80af0d1a0774efa1cf5e3476446ebe6a18ec8c41.png';
-import imgImage from 'figma:asset/e3557472a977dcde942346ee4eb3f18258a08b11.png';
-import imgImage1 from 'figma:asset/9f5cf9fac11ec5119371476df51897d46950cd82.png';
-import imgImage2 from 'figma:asset/fd689d90a78e7bebdf4f8ad29c6a60d952122795.png';
-import imgProfile from 'figma:asset/44e9cf78ca73cfb14b0623d979b1d369f9eaee1f.png';
+import imgBackground from '80af0d1a0774efa1cf5e3476446ebe6a18ec8c41.png';
+import imgImage from 'e3557472a977dcde942346ee4eb3f18258a08b11.png';
+import imgImage1 from '9f5cf9fac11ec5119371476df51897d46950cd82.png';
+import imgImage2 from 'fd689d90a78e7bebdf4f8ad29c6a60d952122795.png';
+import imgProfile from '44e9cf78ca73cfb14b0623d979b1d369f9eaee1f.png';
 
 // Top Navigation Bar
 function TopNavigationBar({ onBack, onSearch }: { onBack: () => void; onSearch: () => void }) {
